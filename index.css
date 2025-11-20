@@ -1,0 +1,92 @@
+/*
+ *global stylings
+*/
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+html{
+    font-size: 16px;
+}
+p{
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 13px;
+}
+/*
+ *working on the headrer section of the webpage
+*/
+#navigation{
+    position: sticky;
+    top: 0%;
+    z-index: 10;
+    background-color: white;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.041);
+    
+}
+#nav_bar{
+    min-height: 9vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+    margin: auto;
+  
+    button{
+        border-radius: 30px;
+        border: none;
+        background-color: aqua;
+        color: white;
+        padding: 0.6rem 0.6rem;
+        font-weight: 300;
+        font-size: 10px;
+       
+    }
+
+}
+#nav_login{
+    list-style: none;
+    padding-left: 40rem;
+    font-size: 10px;
+}
+#nav_logo{
+    li{
+        list-style: none;
+    }
+}
+#discount_info{
+    text-align: center;
+    min-height: 5vh;
+    background-color: rgba(255, 0, 0, 0.973);
+    p{
+        padding-top: 0.3rem;
+        font-size: 16px;
+        color: white;
+    }
+    span{
+        font-size: 9px;
+        color: white;
+    }
+}
+/*
+ *working on the landing page of the website
+*/
+#landing_page{
+    min-height: 80vh;
+    width: 90%;
+    display: flex;
+    background-color: lightblue;
+}
+#landing_image{
+     position: relative;
+    padding: 0rem 4rem 0rem 0rem;
+    flex: 2 1 26rem;
+}
+#landing_message{
+    padding: 0.8rem;
+    flex-direction: column; 
+    font-size: 14px;
+    flex: 1 1 26rem;
+    padding-right: 3rem;
+}
